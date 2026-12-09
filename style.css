@@ -1,0 +1,333 @@
+*{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+html {
+scroll-behavior: smooth;
+}
+body {
+font-family: Arial, Helvetica, sans-serif;
+background-color:#f4f9fa;
+color: #263b40;
+line-height: 1.6;
+}
+header {
+background-color: #087f8c;
+color: white;
+text-align: center;
+padding:25px 15px;
+}
+header h1 {
+font-size: 36px;
+margin-bottom: 5px;
+}
+header p {
+font-size: 16px;
+margin-bottom: 20px;
+}
+nav {
+margin-top: 15px;
+}
+nav a {
+display: inline-block;
+color: white;
+text-decoration: none;
+padding: 10px 14px;
+font-weight: bold;
+transition: 0.3s;
+}
+nav a:hover {
+background-color: white;
+color: #087f8c;
+border-radius: 5px;
+}
+section {
+padding: 50px 8%;
+margin: 20px auto;
+}
+section h2 {
+color: #087f8c;
+font-size: 30px;
+margin-bottom: 15px;
+text-align: center;
+}
+section h3 {
+color: #075d68;
+margin: 15px 0 8px;
+}
+section p {
+margin-bottom: 12px;
+}
+#home {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: space-between;
+gap: 30px;
+background-color: white;
+border-radius: 12px;
+}
+#home h2 {
+text-align: left;
+font-size: 38px;
+}
+#home h3 {
+font-size: 24px;
+}
+#home p {
+max-width: 600px;
+}
+#home img {
+width: 100%;
+max-width: 450px;
+height: 300px;
+object-fit: cover;
+border-radius: 12px;
+}
+#home a {
+display: inline-block;
+background-color: #087f8c;
+color: white;
+padding: 12px 22px;
+border-radius: 6px;
+text-decoration: none;
+font-weight: bold;
+margin-top: 10px;
+}
+#home a:hover {
+background-color: #075d68;
+}
+#specialties {
+background-color: #eaf7f8;
+border-radius: 12px;
+}
+#specialties h3 {
+display: inline-block;
+width: 23%;
+min-width: 200px;
+padding: 22px;
+margin: 10px 0.5%;
+background-color: white;
+border-radius:10px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+text-align: center;
+transition: 0.3s;
+}
+#specialties h3:hover {
+transform: translateY(-5px);
+background-color: #d5f0f1;
+}
+#doctors {
+background-color: white;
+border-radius:12px;
+}
+#doctors article {
+display: inline-block;
+vertical-align: top;
+width: 31%;
+min-width: 230px;
+margin: 1%;
+background-color: #f4f9fa;
+border-radius: 10px;
+overflow: hidden;
+box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+transition: 0.3s;
+}
+#doctors article:hover {
+transform: translateY(-5px);
+}
+#doctors article img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+}
+#doctors article h3,
+#doctors article p,
+#doctors article a{
+margin: 12px 15px;
+}
+#doctors article a {
+display: inline-block;
+color: #087f8c;
+font-weight: bold;
+text-decoration: none;
+}
+#doctors article a:hover {
+text-decoration: underline;
+}
+#about{
+background-color: #eaf7f8;
+border-radius: 12px;
+}
+#about img {
+display: block;
+width: 100%;
+max-width: 650px;
+height: 300px;
+object-fit: cover;
+border-radius: 12px;
+margin: 20px auto;
+}
+#about ul {
+padding-left: 30px;
+}
+#about li {
+margin: 8px 0;
+}
+#appointment {
+background-color: white;
+border-radius: 12px;
+}
+#appointment form {
+max-width: 750px;
+margin: 25px auto;
+padding: 30px;
+background-color: #f4f9fa;
+border-radius: 12px;
+box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+#appointment form p {
+margin-bottom: 18px;
+}
+#appointment label {
+display: block;
+font-weight: bold;
+margin-bottom:7px;
+color: #075d68;
+}
+#appointment input,
+#appointment select,
+#appointment textarea {
+width: 100%;
+padding: 12px;
+border: 1px solid #ccdadd;
+border-radius: 6px;
+font-size: 15px;
+background-color: white;
+}
+#appointment input:focus,
+#appointment select:focus,
+#appointment textarea:focus {
+outline: none;
+border-color: #087f8c;
+box-shadow: 0 0 5px rgba(8,127,140,0.3);
+}
+#appointment button {
+background-color: #087f8c;
+color:white;
+border:none;
+padding: 13px 20px;
+border-radius: 6px;
+font-size: 15px;
+font-weight: bold;
+cursor: pointer;
+margin: 5px;
+transition:0.3s;
+}
+#appointment button:hover {
+background-color: #075d68;
+}
+#appointment button[type="reset"] {
+background-color: #687b82;
+}
+#appointment button[type="reset"]:hover {
+background-color: #405645;
+}
+#health-tips {
+background-color: #eaf7f8;
+border-radius: 12px;
+}
+#health-tips article {
+display: inline-block;
+vertical-align: top;
+width: 45%;
+min-width: 220px;
+margin: 10px 2%;
+padding: 22px;
+background-color: white;
+border-radius: 10px;
+box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+}
+#contact {
+background-color: white;
+text-align: center;
+border-radius: 12px;
+}
+#contact p {
+font-size: 17px;
+}
+#contact a {
+display: inline-block;
+color: white;
+background-color: #087f8c;
+padding: 10px 20px;
+border-radius: 6px;
+text-decoration: none;
+margin-top: 15px;
+}
+#contact a:hover {
+background-color: #075d68;
+}
+footer {
+background-color: #075d68;
+color:white;
+text-align: center;
+padding: 20px;
+}
+@media screen and (max-width: 768px) {
+header h1 {
+font-size: 28px;
+}
+nav a {
+padding: 8px;
+font-size: 13px;
+}
+section {
+padding: 30px 5%;
+}
+#home {
+flex-direction: column;
+text-align: center;
+}
+#home h2 {
+text-align: center;
+font-size: 30px;
+}
+#home img {
+max-width: 100%;
+height: auto;
+}
+#specialties h3 {
+width: 45%;
+min-width: 0;
+}
+#doctors article {
+width: 100%;
+margin: 10px 0;
+}
+#health-tips article {
+width: 100%;
+margin: 10px 0;
+}
+#appointment form {
+padding: 18px;
+}
+}
+@media screen and (max-width: 480px) {
+nav a {
+display: block;
+}
+#specialties h3 {
+width: 100%;
+margin: 8px 0;
+}
+section h2 {
+font-size: 25px;
+}
+#appointment button {
+width: 100%;
+margin: 5px 0;
+}
+}
+
